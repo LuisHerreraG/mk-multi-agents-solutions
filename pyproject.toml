@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name            = "mk_multi_agents_solutions"
+version         = "5.0.0"
+description     = "Multi-agent orchestration framework."
+readme          = "README.md"
+requires-python = ">=3.9"
+authors         = [{name = "MK"}]
+
+dependencies = [
+    "openai",
+    "python-dotenv",
+    "tomlkit"
+]
+
+[tool.pyright]
+typeCheckingMode = "off"
+reportMissingTypeStubs = "none"
+reportAny = "none"
+reportUnknownMemberType = "none"
+reportUnknownVariableType = "none"
+reportUnknownArgumentType= "none"
+reportUnknownLambdaType = "none"
+reportIndexIssue = "none"
+venvPath = "."
+venv = ".venv"

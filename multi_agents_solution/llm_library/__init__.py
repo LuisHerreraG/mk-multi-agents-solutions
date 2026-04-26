@@ -1,0 +1,29 @@
+from multi_agents_solution.llm_library.codex_mini import CodexMini
+from multi_agents_solution.llm_library.deepseek_r1_qwen_32b import DeepSeekR1Qwen32B
+from multi_agents_solution.llm_library.deepseek_v3dot2_instruct import DeepSeekV3dot2Instruct
+from multi_agents_solution.llm_library.deepseek_v3dot2_thinking import DeepSeekV3dot2Thinking
+from multi_agents_solution.llm_library.devstral_small_1dot1 import DevstralSmall1dot1
+from multi_agents_solution.llm_library.gemma3_at_4b import Gemma3at4b
+from multi_agents_solution.llm_library.gp5_codex import Gpt5Codex
+from multi_agents_solution.llm_library.gpt5_standard import Gpt5Standard
+from multi_agents_solution.llm_library.gpt_oss_120b import GptOss120b
+from multi_agents_solution.llm_library.kimi_k2 import KimiK2
+from multi_agents_solution.llm_library.llama_3dot1_at_8b_instruct import Llama3dot1at8bInstruct
+from multi_agents_solution.llm_library.llama_3dot3_at_70b_instruct import Llama3dot3at70bInstruct
+from multi_agents_solution.llm_library.mistral_small_3dot2 import MistralSmall3dot2
+from multi_agents_solution.llm_library.qwen2dot5_at_32b_coder import Qwen2dot5at32bCoder
+from multi_agents_solution.llm_library.qwen3_at_30b_flash_instruct import Qwen3at30bFlashInstruct
+from multi_agents_solution.llm_library.qwen3_at_30b_flash_thinking import Qwen3at30bFlashThinking
+from multi_agents_solution.llm_library.qwen3_at_32b import Qwen3at32b
+from multi_agents_solution.llm_library.qwen3_at_235b_instruct import Qwen3at235bInstruct
+from multi_agents_solution.llm_library.qwen3_at_235b_thinking import Qwen3at235bThinking
+from multi_agents_solution.llm_library.qwen3_coder import Qwen3Coder
+from multi_agents_solution.llm_library.qwen3_coder_flash import Qwen3CoderFlash
+from multi_agents_solution.llm_library.glm_4dot6 import Glm4dot6
+
+
+if __name__ == "__main__":
+    deepseek = DeepSeekV3dot2Thinking.nanogpt()
+
+    print(deepseek.generate_prompt([{"role":"user","content":"Hello!"}]))
+
